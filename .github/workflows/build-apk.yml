@@ -18,8 +18,12 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Android SDK kur
-        uses: android-actions/setup-android@v3
+      - - name: Android SDK kur
+  uses: android-actions/setup-android@v4
+  with:
+    accept-android-sdk-licenses: true
+    log-accepted-android-sdk-licenses: false
+        
 
       - name: Gradle kur
         uses: gradle/actions/setup-gradle@v4
